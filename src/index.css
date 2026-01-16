@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll margin for sections to account for fixed navbar */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-\[float_6s_ease-in-out_infinite\] {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-\[float_5s_ease-in-out_infinite\] {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-\[float_4s_ease-in-out_infinite\] {
+  animation: float 4s ease-in-out infinite;
+}
